@@ -1,6 +1,6 @@
 # 🌱 EcoPlant – Smart Plant Monitoring System
 
-![EcoPlant Tinkercad Design](imageTrinket_DS.png)
+![EcoPlant Tinkercad Design](img/imageTrinket_DS.png)
 
 ## 🇬🇧 English
 
@@ -51,7 +51,7 @@ This project was developed as part of the Tangible Interaction course of the Mul
 
 The following schematic shows the electronic connections between the Arduino, soil moisture sensor, LCD display and LED indicators.
 
-![EcoPlant Circuit Schematic](Schematic%20View.png)
+![EcoPlant Circuit Schematic](img/Schematic%20View.png)
 
 ### Installation
 
@@ -135,7 +135,7 @@ Este proyecto se desarrolló como parte de la asignatura de Interacción Tangibl
 
 **Lista de componentes**
 
-![Lista de componentes EcoPlant](componentList.png)
+![Lista de componentes EcoPlant](img/componentList.png)
 
 ### Tecnologías
 
@@ -150,7 +150,7 @@ Este proyecto se desarrolló como parte de la asignatura de Interacción Tangibl
 
 El siguiente esquema muestra las conexiones electrónicas entre Arduino, el sensor de humedad, la pantalla LCD y los indicadores LED.
 
-![Esquema de conexiones EcoPlant](Schematic%20View.png)
+![Esquema de conexiones EcoPlant](img/Schematic%20View.png)
 
 ### Instalación
 
