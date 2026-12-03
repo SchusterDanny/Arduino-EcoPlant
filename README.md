@@ -2,7 +2,7 @@
 
 ![EcoPlant Tinkercad Design](img/imageTrinket_DS.png)
 
-## 🇬🇧 English
+## English
 
 ### Overview
 
@@ -101,7 +101,7 @@ The complete project documentation is available in the `doc` folder:
 
 ---
 
-## 🇪🇸 Español
+## Español
 
 ### Descripción general
 
