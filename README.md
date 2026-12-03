@@ -36,7 +36,7 @@ This project was developed as part of the Tangible Interaction course of the Mul
 
 **Component list**
 
-![EcoPlant Component List](componentList.png)
+![EcoPlant Component List](img/componentList.png)
 
 ### Technologies
 
